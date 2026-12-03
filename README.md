@@ -62,5 +62,3 @@ Ele traz o resumo, a base, o modelo, os principais insights, as decisões recome
 - O dataset não tem metas, então a comparação é feita mês contra mês anterior (MoM). A comparação ano contra ano (YoY) fica vazia porque a base cobre só alguns meses.
 - Os horários da base estão em UTC e não há coluna de hora separada.
 - O modal do entregador (`dDrivers`) filtra apenas `fDeliveries`.
-
-## Estrutura
